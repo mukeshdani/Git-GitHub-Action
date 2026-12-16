@@ -13,4 +13,7 @@ terraform {
 
 provider azurerm {
     feature{}
+
+
+    shosihsoihj
 }
