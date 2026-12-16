@@ -10,6 +10,10 @@ terraform {
         
     }
 }
+snlisjspoj
+s
+s[sks
+]
 
 provider azurerm {
     feature{}
