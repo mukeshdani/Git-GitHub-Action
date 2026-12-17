@@ -1,8 +1,8 @@
 terraform {
-  required_providers {
-    azurerm ={
-        source 
-        version
-    }
-  }
+    required_providers {
+        azurerm = {
+            source  = "hashicorp/azurer
+
+
+    shosihsoihj
 }
