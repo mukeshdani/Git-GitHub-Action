@@ -21,5 +21,7 @@ jobs: # Yeh ek Map/Object hai
         steps:
             - name: Suraj Dani 
               run: echo "Hello form Dani..............."
+            - name: Clear
+              run: echo "Hello form Clear..............."
 
 
