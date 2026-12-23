@@ -1,0 +1,25 @@
+name: First CI Pipeline
+
+# Kab Chalega
+on: 
+    push: 
+        branches: ["main"]
+
+# Kya kaam karna hai
+jobs: # Yeh ek Map/Object hai
+    build-job: 
+        runs-on: ubuntu-latest  # <-- Fresh Virual Machine
+        steps:
+            - name: Code Leke Aana hai Github se is machine k ander
+              uses: actions/checkout@v7 # <--- Ready made action
+            - name: print Name 
+              run: echo "Hello form github action"
+
+    test-job:
+        needs: build-job
+        runs-on: ubuntu-latest
+        steps:
+            - name: print Name 
+              run: echo "Hello form github action"
+
+
