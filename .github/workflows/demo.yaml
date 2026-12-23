@@ -12,14 +12,14 @@ jobs: # Yeh ek Map/Object hai
         steps:
             - name: Code Leke Aana hai Github se is machine k ander
               uses: actions/checkout@v7 # <--- Ready made action
-            - name: print Name 
+            - name: Mukesh Dani
               run: echo "Hello form github action"
 
     test-job:
         needs: build-job
         runs-on: ubuntu-latest
         steps:
-            - name: print Name 
-              run: echo "Hello form github action"
+            - name: Suraj Dani 
+              run: echo "Hello form Dani..............."
 
 
