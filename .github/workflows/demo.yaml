@@ -24,4 +24,13 @@ jobs: # Yeh ek Map/Object hai
             - name: Clear
               run: echo "Hello form Clear..............."
 
+    deploy-job:
+        needs: test-job
+        runs-on: ubuntu-latest
+        steps:
+            - name: Suraj Dani 
+              run: echo "Hello form Dani..............."
+            - name: Clear
+              run: echo "Hello form Clear..............."
+
 
