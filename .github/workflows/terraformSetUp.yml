@@ -20,6 +20,9 @@ jobs:
         
       - name: Terraform
         run: terraform --version
+
+      - name: Terraform init/plan
+        uses: comu2e/tfnotify-composite-action@1.0.4
             
 
 
