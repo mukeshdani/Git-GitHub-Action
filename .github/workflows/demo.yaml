@@ -3,7 +3,7 @@ name: First CI Pipeline
 # Kab Chalega
 on: 
     push: 
-        branches: ["main"]
+        branches: ["main_ui"]
 
 # Kya kaam karna hai
 jobs: # Yeh ek Map/Object hai
