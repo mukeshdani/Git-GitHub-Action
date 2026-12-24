@@ -7,7 +7,7 @@ on:
     branches: [ "main" ]
 
 jobs:
-  build:
+  Terraform_Init_Validate:
     runs-on: ubuntu-latest
 
     steps:
