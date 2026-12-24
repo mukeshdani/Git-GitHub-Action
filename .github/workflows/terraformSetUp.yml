@@ -19,7 +19,7 @@ jobs:
         uses: hashicorp/setup-terraform@v2.0.3
         
       - name: Terraform
-        run: echo ${terraform --version}
+        run: echo "${terraform --version}"
             
 
 
