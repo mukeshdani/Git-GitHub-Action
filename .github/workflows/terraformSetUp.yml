@@ -22,7 +22,7 @@ jobs:
         run: terraform --version
 
       - name: Terraform init/plan
-        uses: comu2e/tfnotify-composite-action@1.0.4
+        run: echp $GITHUB_WORKSPACE
             
 
 
