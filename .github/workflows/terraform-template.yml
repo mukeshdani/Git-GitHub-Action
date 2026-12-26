@@ -1,37 +1,37 @@
 name: Terraform Reusable Template
 
-on:
-  workflow_call:
-    inputs:
-      environment:
-        description: "Target Environment (dev, uat, prod)"
-        required: true
-        type: string
-      working_dir:
-        description: "Terraform folder path"
-        required: true
-        type: string
-      tfvars_file:
-        description: "Environment tfvars file name"
-        required: true
-        type: string
-      tf_version:
-        description: "Terraform version"
-        required: false
-        type: string
-        default: "1.9.8"
-      run_apply:
-        description: "Should this run terraform apply?"
-        required: false
-        type: boolean
-        default: false
-    secrets:
-      AZURE_CLIENT_ID:
-        required: true
-      AZURE_TENANT_ID:
-        required: true
-      AZURE_SUBSCRIPTION_ID:
-        required: true
+# on:
+#   workflow_call:
+#     inputs:
+#       environment:
+#         description: "Target Environment (dev, uat, prod)"
+#         required: true
+#         type: string
+#       working_dir:
+#         description: "Terraform folder path"
+#         required: true
+#         type: string
+#       tfvars_file:
+#         description: "Environment tfvars file name"
+#         required: true
+#         type: string
+#       tf_version:
+#         description: "Terraform version"
+#         required: false
+#         type: string
+#         default: "1.9.8"
+#       run_apply:
+#         description: "Should this run terraform apply?"
+#         required: false
+#         type: boolean
+#         default: false
+#     secrets:
+#       AZURE_CLIENT_ID:
+#         required: true
+#       AZURE_TENANT_ID:
+#         required: true
+#       AZURE_SUBSCRIPTION_ID:
+#         required: true
 
 permissions:
   contents: read
