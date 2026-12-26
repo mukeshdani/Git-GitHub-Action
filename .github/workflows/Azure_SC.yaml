@@ -47,4 +47,10 @@ jobs:
       - name: Verify Azure Connection
         run: az account show
       
+      - name: terraform plan
+        run: terraform plan
+      
+      - name: terraform apply
+        run: terraform apply --auto-approve 
+      
      
