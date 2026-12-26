@@ -6,4 +6,5 @@ on: workflow_dispatch
 jobs:
   terraform_Init:
      runs-on: ubuntu-latest
-     environment: production
+     steps:
+     - run: echo "Hello"
