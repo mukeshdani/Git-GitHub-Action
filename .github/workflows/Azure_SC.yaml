@@ -21,9 +21,20 @@ jobs:
 
       - name: terraform fmt
         run: terraform fmt
+  
+  Manual_Approval: 
+     needs: terraform_Init_Fmt
+     runs-on: ubuntu-latest
+     environment: prod
+     steps:
+      - run: echo "Approved .................................................."
+      # - name: Manual Workflow Approval
+      #   uses: trstringer/manual-approval@v1.9.0
+      #   with:
+      #     approvers: 1
 
   terraform_Plan: 
-     needs: terraform_Init_Fmt
+     needs: Manual_Approval
      runs-on: ubuntu-latest
      environment: prod
 

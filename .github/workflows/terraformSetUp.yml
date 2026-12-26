@@ -1,11 +1,11 @@
 name: Enterprise Terraform DevSecOps Pipeline
 
-# on:
-#   push:
-#     branches: [ "main" ]
-#   pull_request:
-#     branches: [ "main" ]
-#   workflow_dispatch: # Manual trigger option
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch: # Manual trigger option
 
 # Parallel runs ko rokne ke liye taaki Terraform State file lock/corrupt na ho
 concurrency:
