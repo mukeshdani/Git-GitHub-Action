@@ -28,10 +28,6 @@ jobs:
      environment: prod
      steps:
       - run: echo "Approved .................................................."
-      # - name: Manual Workflow Approval
-      #   uses: trstringer/manual-approval@v1.9.0
-      #   with:
-      #     approvers: 1
 
   terraform_Plan: 
      needs: Manual_Approval
