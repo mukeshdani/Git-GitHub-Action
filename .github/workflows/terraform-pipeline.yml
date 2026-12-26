@@ -1,27 +1,27 @@
 name: Multi-Env Terraform Pipeline (Dev / UAT / Prod)
 
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-  workflow_dispatch:
-    inputs:
-      target_env:
-        description: "Kaunsa environment run karna hai?"
-        required: true
-        type: choice
-        options:
-          - all
-          - dev
-          - uat
-          - prod
-        default: all
-      run_apply:
-        description: "Terraform Apply chalana hai?"
-        required: true
-        type: boolean
-        default: false
+# on:
+#   push:
+#     branches: [ "main" ]
+#   pull_request:
+#     branches: [ "main" ]
+#   workflow_dispatch:
+#     inputs:
+#       target_env:
+#         description: "Kaunsa environment run karna hai?"
+#         required: true
+#         type: choice
+#         options:
+#           - all
+#           - dev
+#           - uat
+#           - prod
+#         default: all
+#       run_apply:
+#         description: "Terraform Apply chalana hai?"
+#         required: true
+#         type: boolean
+#         default: false
 
 concurrency:
   group: terraform-${{ github.ref }}
