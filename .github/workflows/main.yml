@@ -15,5 +15,5 @@ jobs:
     uses: ./.github/workflows/reusable-terraform.yml
 
   run_dev:
+    needs: run_prod
     uses: ./.github/workflows/reusable-terraform.yml
-
