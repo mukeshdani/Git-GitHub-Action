@@ -1,0 +1,19 @@
+name: Terraform Apply With Approval
+
+on: push
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  run_prod:
+    uses: ./.github/workflows/reusable-terraform.yml
+
+  run_dev:
+    uses: ./.github/workflows/reusable-terraform.yml
+
