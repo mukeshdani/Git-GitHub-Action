@@ -13,7 +13,13 @@ concurrency:
 jobs:
   run_prod:
     uses: ./.github/workflows/reusable-terraform.yml
+    with:
+      env: prod
+    secrets: inherit
 
   run_dev:
     needs: run_prod
     uses: ./.github/workflows/reusable-terraform.yml
+    with:
+      env: dev
+    secrets: inherit
