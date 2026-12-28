@@ -1,5 +1,8 @@
 name: Multi-Env Terraform Pipeline (Dev / UAT / Prod)
 
+on: workflow_dispatch
+
+
 # on:
 #   push:
 #     branches: [ "main" ]

@@ -1,9 +1,7 @@
 name: First CI Pipeline
 
-# Kab Chalega
-# on: 
-#     # push: 
-#     #     branches: ["main_ui"]
+on: workflow_dispatch
+
 
 # Kya kaam karna hai
 jobs: # Yeh ek Map/Object hai
