@@ -21,14 +21,12 @@ jobs:
   Manual_Approval:
     needs: terraform_Init_Fmt
     runs-on: ubuntu-latest
-    environment: ${{ inputs.env }}
     steps:
       - run: echo "Approved .................................................."
 
   terraform_Plan:
     needs: Manual_Approval
     runs-on: ubuntu-latest
-    environment: ${{ inputs.env }}
     steps:
       - name: Copy Code From Repo To Runner
         uses: actions/checkout@v7
