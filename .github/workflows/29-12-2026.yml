@@ -1,0 +1,23 @@
+name: Composition Test
+
+on: workflow_dispatch
+
+jobs: 
+    init_job: 
+        runs-on: ubuntu-latest
+        steps:
+            - name: code_copy(Checkout)
+              uses: ./.github/actions/checkout
+            - name: terraform init
+              uses: ./.github/actions/terrforminit
+
+    
+    plan_job: 
+        runs-on: ubuntu-latest
+        steps:
+            - name: code_copy(Checkout)
+              uses: ./.github/actions/checkout
+            - name: terraform init
+              uses: ./.github/actions/terrforminit
+            
+    
