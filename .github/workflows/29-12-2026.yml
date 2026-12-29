@@ -9,7 +9,7 @@ jobs:
             - name: code_copy(Checkout)
               uses: ./.github/actions/checkout
             - name: terraform init
-              uses: ./.github/actions/terrforminit
+              uses: ./.github/actions/terraforminit
 
     
     plan_job: 
@@ -18,6 +18,6 @@ jobs:
             - name: code_copy(Checkout)
               uses: ./.github/actions/checkout
             - name: terraform init
-              uses: ./.github/actions/terrforminit
+              uses: ./.github/actions/terraforminit
             
     
