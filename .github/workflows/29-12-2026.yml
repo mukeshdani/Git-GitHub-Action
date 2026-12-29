@@ -6,6 +6,9 @@ jobs:
     init_job: 
         runs-on: ubuntu-latest
         steps:
+            - name: pretest
+              uses: actions/checkout@v7
+
             - name: code_copy(Checkout)
               uses: ./.github/actions/checkout
             - name: terraform init
@@ -15,6 +18,9 @@ jobs:
     plan_job: 
         runs-on: ubuntu-latest
         steps:
+            - name: pretest
+              uses: actions/checkout@v7
+              
             - name: code_copy(Checkout)
               uses: ./.github/actions/checkout
             - name: terraform init
